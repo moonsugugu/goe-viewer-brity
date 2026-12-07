@@ -7,7 +7,7 @@ GOE메신저가 종료된 뒤에도 내 기록을 계속 보관하고 찾아볼 
 
 made by [문수네집](https://moonsunezipbrand.vercel.app/) · [컨텐츠사이트](https://moonsunezip.com) · [Instagram](https://www.instagram.com/moonsune.zip/)
 
-> **2.0부터 이름이 '브리티 속 GOE'에서 '브리티 속 GOE'로 바뀌었습니다.** 쓰던 기록·설정은 그대로 이어지고, 새 설치판을 실행하면 바로가기도 새 이름으로 바뀝니다.
+> **2.0부터 이름이 'ㄱ할게 GOE'에서 '브리티 속 GOE'로 바뀌었습니다.** 쓰던 기록·설정은 그대로 이어지고, 새 설치판을 실행하면 바로가기도 새 이름으로 바뀝니다.
 >
 > 이 저장소에는 **Brity 탭에서 보기**가 들어간 새 버전(2.0)을 올려 두었습니다.
 > Brity 탭 기능은 실제 Brity 환경에서 확인하는 중입니다. 이전 버전(1.2)은 [goe-viewer](https://github.com/moonsugugu/goe-viewer)에 있습니다.
