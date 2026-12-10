@@ -9,8 +9,15 @@ made by [문수네집](https://moonsunezipbrand.vercel.app/) · [컨텐츠사이
 
 > **2.0부터 이름이 'ㄱ할게 GOE'에서 '브리티 속 GOE'로 바뀌었습니다.** 쓰던 기록·설정은 그대로 이어지고, 새 설치판을 실행하면 바로가기도 새 이름으로 바뀝니다.
 >
-> 이 저장소에는 **Brity 탭에서 보기**가 들어간 새 버전(2.0)을 올려 두었습니다.
+> 이 저장소에는 **Brity 탭에서 보기**가 들어간 새 버전(2.1)을 올려 두었습니다.
 > Brity 탭 기능은 실제 Brity 환경에서 확인하는 중입니다. 이전 버전(1.2)은 [goe-viewer](https://github.com/moonsugugu/goe-viewer)에 있습니다.
+
+## 사용법 영상과 설명서
+
+- ▶ **[상세 사용법 영상 (유튜브, 약 7분)](https://youtu.be/D_NxcRtPqpw)** — 받기부터 Brity 탭 넣기, AI 정리, 교실 옮기기까지 따라 하는 영상입니다.
+- 📄 **[간단 사용설명서 PDF (그림 8장)](https://github.com/moonsugugu/goe-viewer-brity/releases/latest/download/GoeGuide.pdf)** — 받는 곳부터 Brity 탭 넣기까지 그림으로 정리했습니다.
+
+2.1부터는 프로그램 첫 화면 맨 위의 **사용 방법 안내**에서도 두 가지를 바로 열 수 있습니다.
 
 ## 내려받기
 
